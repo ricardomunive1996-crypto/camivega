@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAMILA VEGA</title>
+<meta name="claude:search" content="Invitación digital para una primera comunión, en blanco y verde olivo, con cuenta regresiva en vivo, música, cáliz, paloma y hojas de olivo animadas. Muestra fecha, papás y padrinos, misa y comida con mapas, galería de fotos y botones de WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="description" content="Acompáñanos a celebrar la Primera Comunión de Camila Vega Hernández.">
+<style>
+:root{--olive:#66702f;--deep:#3b431f;--band:#566024;--ink:#353b20;--mid:#8f9a55;--soft:#c3caa0;--cream:#f4f6ea}
+*{box-sizing:border-box;min-width:0}
+body{position:relative;margin:0;background:#fff;color:var(--ink);color-scheme:light;font:600 20px/1.4 "Cormorant Garamond",Georgia,serif;text-align:center;overflow-x:clip}
+h1,h2,h3,p{margin:0;text-wrap:balance}
+main>*{position:relative}main>*>*{position:relative;z-index:2}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+a.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 24px;border-radius:4px;background:var(--soft);color:#2c3216;text-decoration:none;font-weight:700;font-size:19px;transition:background .2s}
+a.btn:hover{background:#fff}a:focus-visible,button:focus-visible{outline:3px solid var(--mid);outline-offset:3px}
+.btn svg{width:22px;height:22px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+[data-t]{white-space:pre-line}</style><link rel="stylesheet" href="letras.css"><script src="datos.js"></script></head><body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main>
+
+<style>
+.hero{padding:22px 20px 54px;max-width:860px;margin:auto}
+.play{display:inline-flex;align-items:center;gap:14px;min-height:58px;padding:0 26px 0 0;border:2px solid var(--olive);border-radius:29px;background:#fff;color:var(--deep);font:inherit;line-height:1.1;text-align:left;cursor:pointer}
+.play i{display:grid;place-items:center;width:66px;align-self:stretch;margin:-1px;border-radius:29px;background:var(--olive)}
+.play svg,#mini svg{width:20px;height:20px;fill:#fff}
+.play b{display:block;font-size:22px}.play small{font-size:16px}
+.p1{display:none}.playing .p0{display:none}.playing .p1{display:block}
+.arch{display:block;width:min(100%,430px);margin:18px auto -14px;overflow:visible}
+.arch text{font:400 47px "Pinyon Script",cursive;fill:var(--olive)}
+.art{width:min(100%,400px);display:block;margin:0 auto;overflow:visible}
+.hero h1{font:400 clamp(66px,19vw,104px)/1 "Pinyon Script",cursive;color:var(--olive);margin:12px 0 0}
+.last{font-size:28px;color:var(--deep)}
+.day{font-size:26px;color:var(--olive);margin-top:34px;font-variant-numeric:lining-nums}
+.day::after{content:"";display:block;width:54px;border-top:1px solid var(--mid);margin:10px auto}
+.where{font-size:18px}
+.rays{transform-origin:200px 158px;animation:turn 60s linear infinite}
+.glow{transform-origin:200px 158px;animation:glow 4s ease-in-out infinite alternate}
+.dove{animation:hover 5s ease-in-out infinite alternate}
+.wing{transform-origin:204px 52px;animation:flap 1.7s ease-in-out infinite alternate}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes glow{from{transform:scale(.92);opacity:.6}to{transform:scale(1.1);opacity:1}}
+@keyframes hover{from{transform:translateY(-4px)}to{transform:translateY(5px)}}
+@keyframes flap{from{transform:scaleY(1.05)}to{transform:scaleY(.72)}}
+#clock{display:flex;justify-content:center;gap:clamp(3px,1.6vw,16px);margin-top:30px;color:var(--olive);line-height:1}
+#clock div{width:clamp(50px,15vw,90px)}
+#clock div:first-child{width:clamp(74px,21vw,116px)}
+#clock b{display:block;font-size:clamp(38px,11.5vw,64px);font-weight:600;font-variant-numeric:lining-nums tabular-nums}
+#clock span{font-size:17px;color:var(--ink)}
+#clock i{font:600 clamp(32px,9vw,46px)/1.2 "Cormorant Garamond",serif}
+#clock.done{font:400 46px/1.1 "Pinyon Script",cursive}
+</style>
+<section class="hero">
+<button class="play" id="music" type="button" aria-pressed="false"><i><svg class="p0" viewBox="0 0 20 20"><path d="M5 2.500v15L17.500 10z"/></svg><svg class="p1" viewBox="0 0 20 20"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg></i><span><b data-t="musicaTitulo">Música para Camila</b><small data-t="musicaTexto">Dale play y acompáñanos</small></span></button>
+<svg class="arch" viewBox="0 0 400 96" role="img" aria-label="Mi Primera Comunión"><path id="ar" d="M14 92Q200 6 386 92" fill="none"/><text text-anchor="middle"><textPath data-t="titulo" href="#ar" startOffset="50%">Mi Primera Comunión</textPath></text></svg>
+<svg class="art" viewBox="0 0 400 350" role="img" aria-label="Cáliz con la hostia, una paloma y una corona de ramas de olivo">
+<defs>
+<radialGradient id="g"><stop stop-color="#e6ebc9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="c"><stop stop-color="#aab46f"/><stop offset=".35" stop-color="#e3e8c6"/><stop offset=".6" stop-color="#8f9a55"/><stop offset="1" stop-color="#5a6428"/></linearGradient>
+</defs>
+<circle class="glow" cx="200" cy="158" r="120" fill="url(#g)"/>
+<g class="rays" id="rays" stroke="#b5bd88" stroke-width="1.6" stroke-linecap="round"></g>
+<g id="wreath"></g>
+<circle cx="200" cy="158" r="35" fill="#fff" stroke="#8f9a55" stroke-width="2"/>
+<circle cx="200" cy="158" r="29" fill="none" stroke="#c3caa0" stroke-width="1.2"/>
+<path d="M200 140v36M187 152h26" stroke="#66702f" stroke-width="3.4" stroke-linecap="round"/>
+<g id="harvest"></g>
+<path d="M160 201h80c0 32-15 52-33 56l2 20c2 10 11 14 27 18 5 2 6 9 2 11-22 4-54 4-76 0-4-2-3-9 2-11 16-4 25-8 27-18l2-20c-18-4-33-24-33-56z" fill="url(#c)"/>
+<ellipse cx="200" cy="201" rx="40" ry="6.5" fill="#6f7a35"/><ellipse cx="200" cy="202" rx="35" ry="4.4" fill="#4b5424"/>
+<ellipse cx="200" cy="266" rx="13" ry="6.5" fill="url(#c)" stroke="#66702f"/>
+<path d="M200 215v24M191 223h18" stroke="#4b5424" stroke-width="2.6" stroke-linecap="round"/>
+<g class="dove" stroke="#66702f" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="#fff">
+<g class="wing"><path d="M212 54C214 32 232 10 262 0c-1 8-4 12-7 15 4 0 6-1 8-2-3 9-8 13-13 16 3 1 5 0 7 0-7 14-20 25-34 29z" fill="#eef1df"/></g>
+<path d="M164 50c4-9 15-11 22-4 7 7 17 7 27 7 12 1 21 6 31 9l20 3c-5 4-10 5-15 5 3 3 6 4 9 5-13 4-25 1-34-4-16 12-44 8-52-14-1-3-3-4-8-7z"/>
+<g class="wing"><path d="M186 56C176 38 172 14 180-6c4 5 6 10 7 14 1-4 2-6 4-9 5 7 7 13 7 19 2-3 3-5 4-7 8 14 10 32 4 47-7 6-15 5-20-2z"/><path d="M187 14c0 14 3 26 8 36M198 18c1 12 2 21 3 30" fill="none" stroke="#b5bd88"/></g>
+<circle cx="174" cy="50" r="1.7" fill="#3f4720" stroke="none"/>
+<g id="twig" stroke="none"></g>
+</g>
+</svg>
+<h1 data-t="nombre">Camila</h1>
+<p class="last" data-t="apellidos">Vega Hernández</p>
+<p class="day" data-t="fechaTexto">04 de diciembre de 2027</p>
+<p class="where" data-t="lugar">Puebla y Tlaxcala, México</p>
+<div id="clock" role="timer" aria-label="Cuenta regresiva para la misa"><div><b id="cd">000</b><span>Días</span></div><i>:</i><div><b id="ch">00</b><span>Horas</span></div><i>:</i><div><b id="cm">00</b><span>Min</span></div><i>:</i><div><b id="cs">00</b><span>Seg</span></div></div>
+</section>
+
+<style>
+.dark{color:var(--cream);padding:58px 20px 64px}
+.dark::before{content:"";position:absolute;z-index:0;inset:0;background:var(--deep);border-radius:50% 50% 0 0/clamp(60px,14vw,130px) clamp(60px,14vw,130px) 0 0}
+.mono{display:block;width:190px;margin:0 auto 14px;overflow:visible}
+.mono text{font:400 118px "Pinyon Script",cursive;fill:#fff}
+.dark h2{font:400 42px/1.1 "Pinyon Script",cursive;color:#fff}
+.names{font-size:23px;margin:10px 0 38px}
+.invite{font-size:24px;max-width:420px;margin:0 auto 20px;color:var(--soft)}
+.stops{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:64px 40px;max-width:860px;margin:44px auto 0}
+.stops article{display:flex;flex-direction:column;align-items:center}
+.line{width:230px;height:auto;margin-bottom:14px;fill:none;stroke:var(--soft);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.line .ink{stroke-dasharray:1;stroke-dashoffset:0}
+.wait .ink{stroke-dashoffset:1}.seen .ink{transition:stroke-dashoffset 2.4s ease-in-out}
+.stops h3{font-size:29px;line-height:1.15;color:#fff;margin-top:6px}
+.addr{max-width:320px;margin:10px 0 4px;font-variant-numeric:lining-nums}
+.time{font-size:30px;color:var(--soft);font-variant-numeric:lining-nums;margin-bottom:18px}
+.stops .btn,.gift .btn{width:min(100%,260px);margin-top:auto}
+.gift{margin:72px auto 0;max-width:460px}
+.gift p{margin-top:12px;font-size:22px}
+.song{max-width:460px;margin:72px auto 0}
+.song p{margin:8px 0 18px;font-size:22px}
+.frame iframe{display:block;width:100%;border:0;border-radius:12px}
+.vid{aspect-ratio:16/9;margin-bottom:40px;border:2px solid var(--mid);border-radius:12px;overflow:hidden;background:#2c3216}
+.vid iframe{display:block;width:100%;height:100%;border:0}
+.vid a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;height:100%;color:#fff;font-size:22px;text-decoration:none}
+.vid svg{width:74px;height:74px;padding:22px 20px 22px 24px;border-radius:50%;background:var(--soft);fill:var(--deep)}
+.frame .btn{max-width:260px;margin:auto}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:620px;margin:64px auto 0}
+.gal img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.gal img:first-child{object-position:0 0}
+.gal .wait{opacity:.05;transform:translateY(16px)}
+.gal .seen{transition:opacity 1.1s ease,transform 1.1s ease}
+</style>
+<section class="dark">
+<svg class="mono" viewBox="0 0 190 130" role="img" aria-label="Monograma C V"><text x="8" y="100" data-t="inicial1">C</text><text x="84" y="116" data-t="inicial2">V</text></svg>
+<h2>Gracias a Dios y a mis papás</h2>
+<p class="names" data-t="papas">Bani Azael Vega Flores<br>Isabel Hernández Avila</p>
+<h2>En compañía de mis padrinos</h2>
+<p class="names" data-t="padrinos">Daniela Hernández Avila<br>Ricardo Orlando Munive Isidoro</p>
+<p class="invite" data-t="invitacion">Te invito a celebrar conmigo el día en que recibiré a Jesús por primera vez</p>
+<div class="stops">
+<article>
+<svg class="line draw" viewBox="0 0 240 190" aria-hidden="true">
+<path class="ink" pathLength="1" d="M20 182H220"/>
+<path class="ink" pathLength="1" d="M86 182V84Q120 44 154 84V182"/>
+<path class="ink" pathLength="1" d="M120 63V34M110 44H130"/>
+<path class="ink" pathLength="1" d="M50 182V74H86M50 74Q68 38 86 74M68 56V36M61 43H75"/>
+<path class="ink" pathLength="1" d="M190 182V74H154M190 74Q172 38 154 74M172 56V36M165 43H179"/>
+<path class="ink" pathLength="1" d="M104 182V146Q120 122 136 146V182M120 134V182"/>
+<circle class="ink" pathLength="1" cx="120" cy="100" r="11"/><path class="ink" pathLength="1" d="M120 89V111M109 100H131"/>
+<path class="ink" pathLength="1" d="M61 104V92Q68 82 75 92V104ZM165 104V92Q172 82 179 92V104Z"/>
+<path class="ink" pathLength="1" d="M61 150V132Q68 122 75 132V150ZM165 150V132Q172 122 179 132V150Z"/>
+<path class="ink" pathLength="1" d="M30 182C18 172 16 156 26 142C36 156 38 172 30 182M210 182C202 172 204 156 214 142C224 156 222 172 210 182"/>
+<path class="ink" pathLength="1" d="M4 62Q8 52 17 56Q24 46 32 56Q40 56 38 64H6ZM202 40Q206 30 215 34Q222 24 230 34Q238 34 236 42H204Z"/>
+</svg>
+<h2>Santa misa</h2>
+<h3 data-t="misaLugar">Iglesia de Santiago Momoxpan</h3>
+<p class="addr" data-t="misaDireccion">Francisco I. Madero 3, Santiago Momoxpan, C.P. 72160, Puebla, Pue.</p>
+<p class="time" data-t="misaHora">12:00 pm</p>
+<a class="btn" target="_blank" rel="noopener" data-h="misaMapa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Ver ubicación</a>
+</article>
+<article>
+<svg class="line draw" viewBox="0 0 240 190" aria-hidden="true">
+<path class="ink" pathLength="1" d="M40 104C42 132 37 154 32 170Q52 184 76 174T120 180T164 174T208 170C203 154 198 132 200 104"/>
+<ellipse class="ink" pathLength="1" cx="120" cy="104" rx="80" ry="22"/>
+<path class="ink" pathLength="1" d="M76 128C76 146 74 160 76 174M120 130V180M164 128C164 146 166 160 164 174"/>
+<ellipse class="ink" pathLength="1" cx="74" cy="103" rx="17" ry="6"/><ellipse class="ink" pathLength="1" cx="166" cy="103" rx="17" ry="6"/><ellipse class="ink" pathLength="1" cx="120" cy="117" rx="18" ry="5.500"/>
+<path class="ink" pathLength="1" d="M111 98C106 88 110 80 114 76H126C130 80 134 88 129 98Q120 102 111 98Z"/>
+<path class="ink" pathLength="1" d="M120 76V34M118 76C112 60 104 52 94 46M122 76C128 60 136 52 146 46"/>
+<g id="bunch" stroke="none"></g>
+<path class="ink" pathLength="1" d="M10 174V66C10 48 34 48 34 66V92M10 82H34M10 98H34M22 82V98M10 122H38"/>
+<path class="ink" pathLength="1" d="M230 174V66C230 48 206 48 206 66V92M230 82H206M230 98H206M218 82V98M230 122H202"/>
+</svg>
+<h2>Comida</h2>
+<h3 data-t="comidaLugar">Salón Los Aguacates</h3>
+<p class="addr" data-t="comidaDireccion">Cristóbal Colón 12, Barrio Xilotzingo, C.P. 90790, Papalotla de Xicohténcatl, Tlaxcala</p>
+<p class="time" data-t="comidaHora">3:00 pm</p>
+<a class="btn" target="_blank" rel="noopener" data-h="comidaMapa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Ver ubicación</a>
+</article>
+</div>
+<div class="gift">
+<svg class="line draw" viewBox="0 0 240 150" aria-hidden="true"><g id="spray" stroke="none"></g><g transform="rotate(-5 120 74)"><path class="ink" pathLength="1" d="M66 36H174V112H66Z"/><path class="ink" pathLength="1" d="M66 36L120 80L174 36M66 112L106 69M174 112L134 69"/></g><circle cx="120" cy="77" r="12" fill="#3b431f"/><path d="M120 70V84M114 75H126"/></svg>
+<h2 data-t="regaloTitulo">Tu presencia es mi mejor regalo</h2>
+<p data-t="regaloTexto">No habrá mesa de regalos. Lo más importante es que me acompañes ese día.</p>
+</div>
+<div class="song">
+<h2>Mis canciones</h2>
+<p data-t="youtubeTexto">«Perfect» de Ed Sheeran,<br>en piano y chelo por SwissDuo</p>
+<div class="vid" id="vid"><a target="_blank" rel="noopener" data-h="youtubeEnlace"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.500v15L17.500 10z"/></svg><span data-t="youtubeBoton">Tocar «Perfect»</span></a></div>
+<p data-t="spotifyTexto">«Blanca Navidad», Kenia Os</p>
+<div class="frame"><div id="spot"><a class="btn" id="song" target="_blank" rel="noopener" data-h="spotifyEnlace"><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5 2.500v15L17.500 10z"/></svg>Escuchar en Spotify</a></div></div>
+</div>
+<div class="gal"><img src="fotos/foto1.jpg" alt="Foto 1 de la galería"><img src="fotos/foto2.jpg" alt="Foto 2 de la galería"><img src="fotos/foto3.jpg" alt="Foto 3 de la galería"><img src="fotos/foto4.jpg" alt="Foto 4 de la galería"></div>
+</section>
+
+<style>
+.ask{background:var(--band);color:#fff;border-top:4px solid #fff;padding:46px 24px 50px}
+.ask>div{max-width:560px;margin:auto;text-align:left}
+.ask h2{font-size:34px;line-height:1.1;font-weight:600;margin:22px 0 14px}
+.ask .btn{background:#fff;margin-top:12px}.ask .btn:hover{background:var(--soft)}
+.ask p{font-size:22px}
+footer{padding:44px 20px 92px;background:#fff;color:var(--olive);font:400 40px/1.15 "Pinyon Script",cursive}
+#mini{position:fixed;right:16px;bottom:16px;z-index:5;width:54px;height:54px;border:2px solid #fff;border-radius:50%;background:var(--olive);display:grid;place-items:center;cursor:pointer}
+#mini[hidden]{display:none}
+</style>
+<section class="ask"><div>
+<p data-t="asistencia">Te esperamos con cariño. La entrada es libre: no necesitas confirmar tu asistencia.</p>
+<h2>¿Tienes dudas? Escríbenos</h2>
+<a class="btn" target="_blank" rel="noopener" data-w="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 21l1.6-5A9 9 0 1 1 8 19.5zM8 11h8M8 14.5h5"/></svg><span data-t="contacto1">WhatsApp de Isabel, mamá</span></a>
+<a class="btn" target="_blank" rel="noopener" data-w="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 21l1.6-5A9 9 0 1 1 8 19.5zM8 11h8M8 14.5h5"/></svg><span data-t="contacto2">WhatsApp de Daniela, madrina</span></a>
+</div></section>
+<footer data-t="despedida">Gracias por acompañarnos</footer>
+</main>
+<script>{
+// Coloca en la página los datos escritos en datos.js
+document.querySelectorAll('[data-t]').forEach(e=>{if(e.dataset.t in DATOS)e.textContent=DATOS[e.dataset.t]});
+document.querySelectorAll('[data-h]').forEach(e=>e.href=DATOS[e.dataset.h]);
+document.querySelectorAll('[data-w]').forEach(e=>{const n=e.dataset.w;e.href='https://wa.me/'+DATOS['numero'+n].replace(/\D/g,'')+'?text='+encodeURIComponent(DATOS['mensaje'+n])});
+const s=document.documentElement.style;s.setProperty('--olive',DATOS.verde);s.setProperty('--deep',DATOS.verdeOscuro);s.setProperty('--soft',DATOS.verdeClaro);
+document.title=(DATOS.nombre+' '+DATOS.apellidos).toUpperCase();
+}</script>
+<button id="mini" type="button" hidden aria-label="Pausar o reanudar la música"><svg class="p0" viewBox="0 0 20 20"><path d="M5 2.500v15L17.500 10z"/></svg><svg class="p1" viewBox="0 0 20 20"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg></button>
+<script>{
+// Cuenta regresiva: la fecha se cambia en datos.js
+const EVENTO=Date.parse(DATOS.fechaReloj+'T'+DATOS.horaReloj+':00-06:00');
+const g=i=>document.getElementById(i),p2=n=>String(n).padStart(2,'0');let timer;
+const tick=()=>{const s=Math.ceil((EVENTO-Date.now())/1000);
+ if(s<=0){clearInterval(timer);g('clock').className='done';g('clock').textContent='¡Llegó el gran día!';return}
+ g('cd').textContent=p2(Math.floor(s/86400));g('ch').textContent=p2(Math.floor(s/3600)%24);g('cm').textContent=p2(Math.floor(s/60)%60);g('cs').textContent=p2(s%60)};
+timer=setInterval(tick,1000);tick();
+}</script>
+<script>{
+const $=s=>document.querySelector(s), cols=['#66702f','#8f9a55','#a9b377','#7b8642'];
+const leaf=(x,y,a,s,c)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><path d="M0 0C8-9 26-10 38 0 26 10 8 9 0 0Z" fill="${c}"/><path d="M0 0C8-9 26-10 38 0Z" fill="#fff" opacity=".2"/><path d="M2 0H34" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/></g>`;
+// rama de olivo sobre una curva dada por f(t) -> [x,y]
+const branch=(f,n,s,olives)=>{let line='',out='';
+ for(let i=0;i<=40;i++)line+=(i?'L':'M')+f(i/40).map(v=>v.toFixed(1)).join(' ');
+ for(let i=1;i<=n;i++){const t=i/n,[x,y]=f(t),[u,v]=f(t-.02),a=Math.atan2(y-v,x-u)*180/Math.PI,k=s*(1.05-.35*t);
+  if(olives&&i%3===1&&i<n)out+=`<ellipse cx="${x+Math.cos((a+90)/57.3)*9}" cy="${y+Math.sin((a+90)/57.3)*9}" rx="4.600" ry="6" fill="#4b5424"/>`;
+  out+=i===n?leaf(x,y,a,k,cols[1]):leaf(x,y,a-38,k,cols[i%4])+leaf(x,y,a+38,k,cols[(i+1)%4])}
+ return `<path d="${line}" fill="none" stroke="#66702f" stroke-width="2"/>`+out};
+const arc=d=>t=>{const a=(90+d*(8+t*128))/57.2958;return[200+Math.cos(a)*150,174+Math.sin(a)*150]};
+$('#wreath').innerHTML=branch(arc(1),13,.82,1)+branch(arc(-1),13,.82,1);
+$('#twig').innerHTML='<path d="M165 52C156 56 150 62 146 70" stroke="#66702f" stroke-width="1.500" fill="none"/>'+leaf(157,56,170,.34,cols[0])+leaf(152,61,60,.36,cols[1])+leaf(150,63,165,.34,cols[0])+leaf(146,70,115,.36,cols[1]);
+$('#rays').innerHTML=Array.from({length:32},(_,i)=>`<path d="M200 ${158-46}V${158-(i%2?62:80)}" transform="rotate(${i*11.25} 200 158)"/>`).join('');
+let h='';[[0,0],[12,0],[24,0],[6,10],[18,10],[30,9],[12,20],[24,19],[18,29]].forEach(([x,y],i)=>h+=`<circle cx="${122+x}" cy="${268+y}" r="6.800" fill="${cols[i%2?3:0]}"/><circle cx="${120+x}" cy="${266+y}" r="1.800" fill="#fff" opacity=".6"/>`);
+h+='<path d="M137 262C138 255 142 250 148 248" stroke="#66702f" stroke-width="2.200" fill="none"/>'+leaf(140,256,200,.6,cols[1]);
+[[236,302,18],[238,304,38],[240,305,58]].forEach(([x,y,r])=>{h+=`<g transform="translate(${x} ${y}) rotate(${r})"><path d="M0 0V-46" stroke="#a9a55a" stroke-width="1.600"/>`;for(let i=0;i<5;i++)h+=`<ellipse cx="-3.600" cy="${-34-i*7}" rx="2.600" ry="5" fill="#b9b566" transform="rotate(-24 -3.600 ${-34-i*7})"/><ellipse cx="3.600" cy="${-34-i*7}" rx="2.600" ry="5" fill="#99964a" transform="rotate(24 3.600 ${-34-i*7})"/>`;h+='<ellipse cy="-70" rx="2.600" ry="5.500" fill="#b9b566"/></g>'});
+$('#harvest').innerHTML=h;
+
+// hojas de olivo y destellos cayendo en el fondo
+const c=$('#sky'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let W,H,P=[];
+const R=(a,b)=>a+Math.random()*(b-a);
+const make=top=>({x:R(0,W),y:top?-40:R(-40,H),s:R(.45,1),v:R(16,38),p:R(0,6.3),w:R(.4,1),r:R(0,6.3),k:R(-.5,.5),o:R(.2,.4),c:['#8f9a55','#a9b377','#b7c08a'][Math.random()*3|0],d:Math.random()<.4});
+const size=()=>{const w=innerWidth,k=Math.min(devicePixelRatio||1,2);if(w===W&&Math.abs(innerHeight-H)<120)return;W=w;H=innerHeight+100;c.style.height=H+'px';c.width=W*k;c.height=H*k;x.setTransform(k,0,0,k,0,0);P=Array.from({length:Math.min(60,24+W/28|0)},()=>make());if(still)draw(0)};
+const draw=dt=>{x.clearRect(0,0,W,H);P.forEach((l,i)=>{l.y+=l.v*dt;l.p+=l.w*dt;l.r+=l.k*dt;if(l.y>H+40)P[i]=l=make(1);
+ x.save();x.translate(l.x+Math.sin(l.p)*28,l.y);x.fillStyle=l.c;
+ if(l.d){x.globalAlpha=.15+.3*Math.abs(Math.sin(l.p*1.6));x.beginPath();x.arc(0,0,2+l.s*2.5,0,7);x.fill()}
+ else{x.globalAlpha=l.o;x.rotate(l.r);x.scale(l.s,l.s*(.45+.55*Math.abs(Math.cos(l.p))));x.beginPath();x.moveTo(-19,0);x.bezierCurveTo(-11,-9,7,-10,19,0);x.bezierCurveTo(7,10,-11,9,-19,0);x.fill();x.strokeStyle='#fff';x.lineWidth=.8;x.beginPath();x.moveTo(-17,0);x.lineTo(15,0);x.stroke()}
+ x.restore()})};
+size();addEventListener('resize',size);
+if(!still){let last=performance.now();const loop=n=>{draw(Math.min(.05,(n-last)/1000));last=n;requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+const lite=['#c3caa0','#a9b377','#dfe4c6','#8f9a55'];
+const lf=(l)=>l.map(([x,y,a,s],i)=>leaf(x,y,a,s,lite[i%4])).join('');
+$('#bunch').innerHTML=lf([[120,36,-90,.62],[120,50,-140,.5],[120,54,-40,.5],[94,46,-160,.6],[104,54,-100,.5],[106,57,170,.45],[146,46,-20,.6],[136,54,-80,.5],[134,57,10,.45],[120,66,-125,.4],[120,68,-55,.4]]);
+const side=d=>t=>{const a=(90+d*(14+t*112))/57.2958;return[120+Math.cos(a)*92,72+Math.sin(a)*66]};
+$('#spray').innerHTML=(branch(side(1),9,.5,0)+branch(side(-1),9,.5,0)).replaceAll('#66702f','#a9b377').replaceAll('#7b8642','#c3caa0');
+if(!still&&'IntersectionObserver'in window){const els=document.querySelectorAll('.draw,.gal img');
+ const see=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');e.target.classList.remove('wait');see.unobserve(e.target)}}),{threshold:.2});
+ els.forEach(e=>{e.classList.add('wait');see.observe(e)})}
+}</script>
+<script>{
+// Música de fondo: archivo musica.mp3
+const b=document.getElementById('music'),m=document.getElementById('mini');let a,resume=false;
+const show=()=>{const on=!!a&&!a.paused;document.body.classList.toggle('playing',on);b.setAttribute('aria-pressed',on);if(on)m.hidden=false};
+const flip=()=>{
+ if(!a){a=new Audio('musica.mp3');a.loop=true;a.volume=.7;a.addEventListener('play',show);a.addEventListener('pause',show)}
+ a.paused?a.play().catch(show):a.pause()};
+// Canción de Spotify: el enlace se cambia en datos.js
+const CANCION='spotify:track:'+(DATOS.spotifyEnlace.match(/track\/(\w+)/)||[])[1];let spot=null,sounding=false;
+const hush=()=>{resume=false;if(a)a.pause()};
+document.getElementById('song').addEventListener('click',hush);
+// Video de YouTube: el enlace se cambia en datos.js
+const VIDEO=(DATOS.youtubeEnlace.match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/)||[])[1],vid=document.getElementById('vid'),poster=vid.firstElementChild,web=/^https?:$/.test(location.protocol)&&!/claude/i.test(location.hostname);
+const shut=()=>{if(vid.firstElementChild!==poster)vid.replaceChildren(poster)};
+poster.addEventListener('click',e=>{hush();if(spot&&sounding)spot.pause();if(!web)return;e.preventDefault();
+ const f=document.createElement('iframe');f.title=DATOS.youtubeBoton;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+ f.src='https://www.youtube-nocookie.com/embed/'+VIDEO+'?autoplay=1&playsinline=1&rel=0';vid.replaceChildren(f)});
+if(web){
+ window.onSpotifyIframeApiReady=api=>api.createController(document.getElementById('spot'),{uri:CANCION,width:'100%',height:152},c=>{spot=c;
+  c.addListener('playback_update',e=>{const on=!e.data.isPaused;if(on&&!sounding){hush();shut()}sounding=on})});
+ const s=document.createElement('script');s.src='https://open.spotify.com/embed/iframe-api/v1';s.async=true;document.body.append(s)}
+const flip2=()=>{if(!a||a.paused)shut();if(spot&&sounding&&(!a||a.paused))spot.pause();flip()};
+b.addEventListener('click',flip2);m.addEventListener('click',flip2);
+document.addEventListener('visibilitychange',()=>{if(!a)return;if(document.hidden){resume=!a.paused;a.pause()}else if(resume){resume=false;a.play().catch(show)}});
+}</script>
+</body></html>

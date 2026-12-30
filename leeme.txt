@@ -1,0 +1,24 @@
+CÓMO EDITAR LA INVITACIÓN
+
+1. Descomprime el ZIP en una carpeta. Trabaja siempre desde esa carpeta, no dentro del ZIP.
+
+2. TEXTOS, FECHA, RELOJ, WHATSAPP, CANCIONES Y COLORES
+   Abre datos.js con el Bloc de notas (clic derecho, Abrir con).
+   Cambia lo que está entre comillas y guarda.
+
+3. FOTOS
+   Están en la carpeta fotos. Reemplaza foto1.jpg, foto2.jpg, foto3.jpg o foto4.jpg
+   por otra con exactamente el mismo nombre. Se ven mejor las fotos verticales.
+
+4. MÚSICA DE FONDO
+   Reemplaza musica.mp3 por tu melodía, con el mismo nombre y en formato MP3.
+
+5. VER LOS CAMBIOS
+   Abre index.html con Chrome. Si ya estaba abierto, recarga la página.
+   En la computadora, las canciones se abren aparte. En Netlify se tocan dentro de la invitación.
+
+6. SUBIRLA A INTERNET
+   Sube la carpeta completa a Netlify, no solo index.html.
+
+Si la página se ve mal después de un cambio en datos.js, casi siempre falta una comilla o una coma.
+Guarda una copia del original antes de empezar.
